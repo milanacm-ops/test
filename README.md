@@ -5,6 +5,8 @@ application up and running.
 
 Things you may want to cover:
 
+* Bla blah blah
+
 * Ruby version
 
 * System dependencies
